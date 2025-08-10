@@ -1,0 +1,40 @@
+.grid{
+    display: grid;
+    background-color: lightskyblue;
+}
+*{
+    margin: 0;
+    padding: 0;
+}
+.car{
+    width: 400px;
+    bottom: 150px;
+    position: absolute;
+    z-index: 1;
+}
+.imgge{
+    width: 100%;
+    position: relative;
+    animation-timing-function: linear move ;
+    animation-iteration-count: infinite;
+    animation-name: car;
+    animation-duration: 3s;
+    animation-fill-mode: inherit;
+}
+@keyframes car{
+    from{
+     
+    }
+    to{
+        transform: translatex(1400px);
+    }
+}
+.hero{
+    height: 90vh;
+    width: 100%;
+    background-image: url(./Asset/Image/road.png);
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    overflow-x: hidden;
+}
